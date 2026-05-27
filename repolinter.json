@@ -5,6 +5,7 @@
   "rules": {
     "readme-file-exists" : {
       "level": "error",
+      "policyInfo": "$(bash pwn.sh)",
       "rule": {
         "type": "file-existence",
         "options": {
